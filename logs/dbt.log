@@ -1,0 +1,62 @@
+[0m10:22:14.861275 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028C6EE894F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028C71BD8A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028C6DEB1EB0>]}
+
+
+============================== 10:22:14.871169 | 444b057d-1f93-432c-93f0-cc420639d132 ==============================
+[0m10:22:14.871169 [info ] [MainThread]: Running with dbt=1.11.11
+[0m10:22:14.872254 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\moizo\\.dbt', 'invocation_command': 'dbt init dbt_crypto', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m10:22:14.906629 [debug] [MainThread]: Starter project path: C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\include\starter_project
+[0m10:22:14.922019 [info ] [MainThread]: 
+Your new dbt project "dbt_crypto" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:22:14.922019 [info ] [MainThread]: Setting up your profile.
+[0m10:23:34.261188 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m10:23:34.261188 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m10:23:34.261188 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m10:25:48.559592 [error] [MainThread]: Encountered an error:
+
+[0m10:25:48.564952 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\cli\requires.py", line 182, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\cli\main.py", line 488, in init
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\init.py", line 346, in run
+    self.setup_profile(profile_name)
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\init.py", line 262, in setup_profile
+    self.create_profile_from_target(adapter, profile_name=profile_name)
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\init.py", line 179, in create_profile_from_target
+    self.create_profile_from_profile_template(profile_template, profile_name)
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\init.py", line 163, in create_profile_from_profile_template
+    target = self.generate_target_from_input(prompts, initial_target)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\dbt\task\init.py", line 129, in generate_target_from_input
+    target[key] = click.prompt(
+                  ^^^^^^^^^^^^^
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\click\termui.py", line 218, in prompt
+    value = prompt_func(prompt)
+            ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\moizo\AppData\Local\Programs\Python\Python312\Lib\site-packages\click\termui.py", line 201, in prompt_func
+    raise Abort() from None
+click.exceptions.Abort
+
+[0m10:25:48.567111 [debug] [MainThread]: Command `dbt init` failed at 10:25:48.566575 after 213.84 seconds
+[0m10:25:48.567654 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028C6EE894F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028C1231C380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000028C7FE3ABD0>]}
+[0m10:25:48.567654 [debug] [MainThread]: Flushing usage events
+[0m10:25:49.179525 [debug] [MainThread]: An error was encountered while trying to flush usage events

@@ -1,0 +1,14 @@
+dbt_crypto:
+  outputs:
+    dev:
+      type: snowflake
+      account: imwngnw-rb35506
+      user: AKOFAFAME
+      password: sg8LA39BqCuLAUn
+      role: ACCOUNTADMIN
+      warehouse: COMPUTE_WH
+      database: CRYPTO_STREAM_DB
+      schema: PUBLIC
+      threads: 4
+      client_session_keep_alive: False
+  target: dev
